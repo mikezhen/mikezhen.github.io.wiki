@@ -10,7 +10,7 @@ Learn more about GitHub Pages [here](https://help.github.com/articles/what-is-gi
 There are multiple different ways to create this page including Jekyll or plain HTML. I will be using React to build the frontend interface and compiling the application into static files, which will be published on GitHub Pages.
 
 ## Table of Contents
-* Getting Started
+* [Getting Started](https://github.com/mikezhen/mikezhen.github.io/wiki/Getting-Started)
 * Learning React
 * Mobile-Responsiveness
 * Code Linting
