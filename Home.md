@@ -13,7 +13,7 @@ Along the way, I will also use this simple project to explore other software dev
 
 ## Table of Contents
 * [Getting Started](https://github.com/mikezhen/mikezhen.github.io/wiki/Getting-Started)
-* Learning React
+* [Learning React](https://github.com/mikezhen/mikezhen.github.io/wiki/Learning-React)
 * Integrating Redux
 * Mobile-Responsiveness
 * Code Linting
